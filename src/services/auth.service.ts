@@ -128,6 +128,30 @@ export async function signIn(email: string, password: string): Promise<AppUser> 
   return toAppUser(data.session.user)
 }
 
+// Sends a 6-digit sign-in code to an address that already has an account.
+// shouldCreateUser is false on purpose: this is the sign-in path, so a typo
+// must not silently register a stray account. /register stays the only signup
+// route. An unknown address comes back as an error, which trades a little
+// enumeration surface for a message the user can actually act on.
+export async function sendSignInCode(email: string): Promise<void> {
+  requireConfigured()
+  const { error } = await supabase.auth.signInWithOtp({
+    email,
+    options: { shouldCreateUser: false },
+  })
+  rethrow(error)
+}
+
+// Redeems a sign-in code. The session it returns is identical to a password
+// session, so onAuthStateChange and every route gate keep working unchanged.
+export async function verifySignInCode(email: string, token: string): Promise<AppUser> {
+  requireConfigured()
+  const { data, error } = await supabase.auth.verifyOtp({ type: 'email', email, token })
+  rethrow(error)
+  if (!data.session) throw new AuthError('That code was not accepted. Request a new one.')
+  return toAppUser(data.session.user)
+}
+
 export async function signOut(): Promise<void> {
   requireConfigured()
   const { error } = await supabase.auth.signOut()
