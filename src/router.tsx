@@ -26,6 +26,8 @@ const ExtensionDetail = page(() => import('@/pages/ExtensionDetail'), 'Extension
 const Compare = page(() => import('@/pages/Compare'), 'Compare')
 const Submit = page(() => import('@/pages/Submit'), 'Submit')
 const About = page(() => import('@/pages/About'), 'About')
+const Privacy = page(() => import('@/pages/Privacy'), 'Privacy')
+const Terms = page(() => import('@/pages/Terms'), 'Terms')
 const Register = page(() => import('@/pages/auth/Register'), 'Register')
 const ForgotPassword = page(() => import('@/pages/auth/ForgotPassword'), 'ForgotPassword')
 const ResetPassword = page(() => import('@/pages/auth/ResetPassword'), 'ResetPassword')
@@ -49,6 +51,8 @@ const routes: RouteObject[] = [
       { path: 'compare', element: <Compare /> },
       { path: 'submit', element: <Submit /> },
       { path: 'about', element: <About /> },
+      { path: 'privacy', element: <Privacy /> },
+      { path: 'terms', element: <Terms /> },
       { path: 'login', element: <Login /> },
       { path: 'register', element: <Register /> },
       { path: 'forgot-password', element: <ForgotPassword /> },

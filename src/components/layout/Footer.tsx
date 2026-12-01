@@ -11,6 +11,13 @@ const contributeLinks = [
   { label: 'Compare extensions', to: '/compare' },
 ]
 
+// Kept out of the Explore column: these belong next to the copyright line,
+// where people look for them, and nowhere else.
+const legalLinks = [
+  { label: 'Privacy Policy', to: '/privacy' },
+  { label: 'Terms of Service', to: '/terms' },
+]
+
 export function Footer() {
   const year = new Date().getFullYear()
 
@@ -74,10 +81,24 @@ export function Footer() {
           </nav>
         </div>
 
-        <div className="mt-8 border-t border-border/60 pt-6 text-center text-sm text-muted-foreground xs:mt-10">
+        <div className="mt-8 flex flex-col items-center gap-3 border-t border-border/60 pt-6 text-center text-sm text-muted-foreground xs:mt-10 sm:flex-row sm:justify-between sm:text-left">
           <p>
             &copy; {year} {env.appName}. All rights reserved.
           </p>
+          <nav aria-label="Legal">
+            <ul className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+              {legalLinks.map((item) => (
+                <li key={item.to}>
+                  <Link
+                    to={item.to}
+                    className="transition-colors hover:text-foreground"
+                  >
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
         </div>
       </Container>
     </footer>
