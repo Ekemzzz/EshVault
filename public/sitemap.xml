@@ -11,6 +11,8 @@
   <url><loc>https://esh-vault.vercel.app/categories</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://esh-vault.vercel.app/submit</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
   <url><loc>https://esh-vault.vercel.app/about</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://esh-vault.vercel.app/privacy</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
+  <url><loc>https://esh-vault.vercel.app/terms</loc><changefreq>yearly</changefreq><priority>0.2</priority></url>
 
   <url><loc>https://esh-vault.vercel.app/categories/productivity</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://esh-vault.vercel.app/categories/security</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
