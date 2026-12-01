@@ -155,7 +155,7 @@ export function Login() {
             onClick={() => switchMode('code')}
             className="focus-ring min-h-[44px] w-full rounded-md border border-input bg-transparent px-3 text-sm font-medium transition-colors hover:bg-muted/40"
           >
-            Email me a sign-in code instead
+            Email me a sign-in link instead
           </button>
         </form>
       ) : (
@@ -163,7 +163,8 @@ export function Login() {
           {error && <AuthMessage kind="error">{error}</AuthMessage>}
           {codeSent && (
             <AuthMessage kind="success">
-              A 6-digit code is on its way to {email.trim()}. Check spam if it has not landed.
+              We emailed {email.trim()}. Open the sign-in link in that message to continue, or enter
+              the 6 digits below if the email shows them. Check spam if nothing landed.
             </AuthMessage>
           )}
           <AuthField
@@ -177,13 +178,13 @@ export function Login() {
           />
           {codeSent && (
             <AuthField
-              label="Code from your email"
+              label="6-digit code"
               id="login-code"
+              hint="Only needed when the email shows a code. If it shows a button, just open that instead."
               inputMode="numeric"
               autoComplete="one-time-code"
               maxLength={6}
               placeholder="123456"
-              required
               value={code}
               onChange={(e) => setCode(e.target.value.replace(/\D/g, ''))}
             />
@@ -197,7 +198,7 @@ export function Login() {
               Use my password instead
             </button>
             <Button type="submit" disabled={busy}>
-              {busy ? 'Working…' : codeSent ? 'Verify and sign in' : 'Send code'}
+              {busy ? 'Working…' : codeSent ? 'Verify and sign in' : 'Send sign-in email'}
             </Button>
           </div>
           {codeSent && (
@@ -207,7 +208,7 @@ export function Login() {
               disabled={busy}
               className="focus-ring rounded-md text-sm text-muted-foreground hover:text-foreground hover:underline disabled:opacity-50"
             >
-              Send a new code
+              Send the email again
             </button>
           )}
         </form>
