@@ -1,9 +1,8 @@
 User-agent: *
 Allow: /
 
-# Replace with your production domain before launch, e.g.
-# Sitemap: https://yourdomain.example/sitemap.xml
-Sitemap: /sitemap.xml
+# Crawlers ignore a relative Sitemap value, so this must stay absolute.
+Sitemap: https://esh-vault.vercel.app/sitemap.xml
 
 # Private areas
 Disallow: /admin

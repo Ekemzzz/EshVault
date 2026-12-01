@@ -181,9 +181,10 @@ Order matters, because Supabase needs the live URL.
    URLs. Registration and password reset both redirect there.
 4. **Email**: configure custom SMTP, then enable Confirm email. Without SMTP,
    password reset depends on a rate-limited built-in sender.
-5. **Domain placeholders**: replace `YOUR-DOMAIN.example` in
-   `public/sitemap.xml` and make the `Sitemap:` line in `public/robots.txt`
-   an absolute URL.
+5. **Canonical host**: `public/sitemap.xml` and the `Sitemap:` line in
+   `public/robots.txt` are set to `https://esh-vault.vercel.app`. Moving to a
+   custom domain means rewriting both files and the Supabase redirect
+   allowlist in the same pass.
 6. **Admin hygiene**: revoke the admin role from any throwaway test account.
 
 ### Content still to finish

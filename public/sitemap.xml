@@ -1,46 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   Static sitemap for the current published catalog. Regenerate this list when
-  extensions are added/removed (the slugs below match the seeded catalog), and
-  replace https://YOUR-DOMAIN.example with the real production host at deploy.
+  extensions are added/removed (the slugs below match the seeded catalog). The
+  host is the live Vercel deployment: if that ever changes, update it here, in
+  public/robots.txt, and in the Supabase auth redirect allowlist.
 -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://YOUR-DOMAIN.example/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/browse</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/categories</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/submit</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/about</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://esh-vault.vercel.app/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://esh-vault.vercel.app/browse</loc><changefreq>daily</changefreq><priority>0.9</priority></url>
+  <url><loc>https://esh-vault.vercel.app/categories</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://esh-vault.vercel.app/submit</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://esh-vault.vercel.app/about</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
 
-  <url><loc>https://YOUR-DOMAIN.example/categories/productivity</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/categories/security</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/categories/design</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/categories/development</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/categories/ai</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/categories/shopping</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/categories/social</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://esh-vault.vercel.app/categories/productivity</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://esh-vault.vercel.app/categories/security</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://esh-vault.vercel.app/categories/design</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://esh-vault.vercel.app/categories/development</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://esh-vault.vercel.app/categories/ai</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://esh-vault.vercel.app/categories/shopping</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://esh-vault.vercel.app/categories/social</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
 
-  <url><loc>https://YOUR-DOMAIN.example/extensions/react-developer-tools</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/requestly</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/axe-devtools</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/cookie-editor</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/google-keep</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/onetab</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/todoist</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/notion-web-clipper</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/bitwarden</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/ublock-origin-lite</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/adguard</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/monica</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/sider</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/merlin</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/harpa-ai</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/perfectpixel</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/muzli</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/colorzilla</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/capital-one-shopping</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/keepa</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/coupert</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/buffer</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/hunter</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://YOUR-DOMAIN.example/extensions/seoquake</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/react-developer-tools</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/requestly</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/axe-devtools</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/cookie-editor</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/google-keep</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/onetab</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/todoist</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/notion-web-clipper</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/bitwarden</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/ublock-origin-lite</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/adguard</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/monica</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/sider</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/merlin</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/harpa-ai</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/perfectpixel</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/muzli</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/colorzilla</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/capital-one-shopping</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/keepa</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/coupert</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/buffer</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/hunter</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://esh-vault.vercel.app/extensions/seoquake</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>
