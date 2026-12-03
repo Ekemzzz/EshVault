@@ -20,7 +20,8 @@ export interface LegalRelated {
 }
 
 interface LegalPageProps {
-  eyebrow: string
+  /** Optional: pages that lead with the H1 simply omit it. */
+  eyebrow?: string
   title: string
   summary: string
   intro: ReactNode
